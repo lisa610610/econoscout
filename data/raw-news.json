@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-18T12:07:35+08:00",
-  "total_collected": 174,
+  "fetched_at": "2026-12-19T12:00:50+08:00",
+  "total_collected": 175,
   "sources_status": [
     {
       "source": "GoogleNews",
@@ -24,7 +24,7 @@
       "source": "BingNews",
       "topic": "宏观/物价",
       "ok": true,
-      "count": 10
+      "count": 11
     },
     {
       "source": "GoogleNews",
@@ -36,7 +36,7 @@
       "source": "BingNews",
       "topic": "宏观/物价",
       "ok": true,
-      "count": 8
+      "count": 9
     },
     {
       "source": "GoogleNews",
@@ -90,7 +90,7 @@
   "articles": [
     {
       "title": "中、美10月CPI、PPI等经济数据将密集出炉丨一周前瞻",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17c3c0e44869380f32f719b67c5&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fmarketresearch%2f2026-11-09%2fdoc-iniyauwe3115151.shtml&c=16602483500164240719&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2601681621408cb6c614dd6f0d8770&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fmarketresearch%2f2026-11-09%2fdoc-iniyauwe3115151.shtml&c=16602483500164240719&mkt=en-us",
       "summary": "本周（11月9日—11月15日），国内方面，10月CPI、PPI将出炉，10月M2、社会融资规模增量及新增人民币贷款等金融数据将密集公布，央行上调外汇存款准备金率2个百分点将于11月15日起正式实施；海外方面，美国10月CPI、核心CPI及PPI将密集出炉，欧元区三季度GDP修正值、美国首次申请失业救济人数等数据值得关注。",
       "published_raw": "Mon, 09 Nov 2026 00:51:00 GMT",
       "source": "BingNews",
@@ -98,8 +98,17 @@
       "score": 19
     },
     {
+      "title": "重磅经济数据今日公布；中国黄金储备有望升至全球第三｜21早新闻",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2601681621408cb6c614dd6f0d8770&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261209A04T2600&c=8352111682448588144&mkt=en-us",
+      "summary": "今日关注今日9时30分，国家统计局将公布11月CPI、PPI数据。有机构此前预测，11月食品、能源等价格较弱，当月居民消费价格（CPI）同比增速或小幅回落；国际油价高位下行或带动11月工业生产者出厂价格（PPI）同比增速回落。宏观经济1、海关总署：2026年前11个月我国货物贸易进出口总值49.8万亿元，同比增长20.8%，延续良好增 ...",
+      "published_raw": "Tue, 08 Dec 2026 23:22:00 GMT",
+      "source": "BingNews",
+      "topic": "宏观/物价",
+      "score": 19
+    },
+    {
       "title": "通缩幽灵挥之不去，中国3月份CPI和PPI指数仍呈收缩之势",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17c3c0e44869380f32f719b67c5&url=https%3a%2f%2fwww.voachinese.com%2fa%2fchina-s-weak-cpi-factory-gate-deflation-point-to-more-stimulus-20240411%2f7565642.html&c=13923475028768357345&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2601681621408cb6c614dd6f0d8770&url=https%3a%2f%2fwww.voachinese.com%2fa%2fchina-s-weak-cpi-factory-gate-deflation-point-to-more-stimulus-20240411%2f7565642.html&c=13923475028768357345&mkt=en-us",
       "summary": "中国3月的消费者价格指数（CPI）增幅低于预期，生产者价格指数（PPI）通缩持续存在，在需求依然疲软的情况下，中国当局的政策制定者面临着推出更多刺激措施的压力。 路透社的报道说，全球第二大经济体令人担忧的通货紧缩压力似乎正在缓慢缓解，但 ...",
       "published_raw": "Thu, 11 Apr 2024 14:22:00 GMT",
       "source": "BingNews",
@@ -107,19 +116,37 @@
       "score": 15
     },
     {
-      "title": "新一年中国通缩加剧 习近平喊话民企要唱好经济光明论",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17c3c0e44869380f32f719b67c5&url=https%3a%2f%2fwww.rfa.org%2fmandarin%2fyataibaodao%2fjingmao%2fec-02082024071026.html&c=11979204471437382279&mkt=en-us",
-      "summary": "中国在春节前发布最新经济数据，CPI和PPI同比均下跌，连续四个月出现通缩，更有加剧的状况。与此同时，中国国家主席习近平借新春前与各民主党派人士会面的机会向民企喊话，要求唱好经济光明论。 中国国家统计局周四（2月8日）公布1月的居民消费价格指数 ...",
-      "published_raw": "Wed, 07 Feb 2024 21:01:00 GMT",
-      "source": "BingNews",
-      "topic": "宏观/物价",
-      "score": 15
-    },
-    {
       "title": "中国7月份CPI、PPI同比涨幅放缓",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17c3c0e44869380f32f719b67c5&url=https%3a%2f%2fwww.epochtimes.com%2fgb%2f26%2f8%2f9%2fn14826095.htm&c=4591700252935214793&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2601681621408cb6c614dd6f0d8770&url=https%3a%2f%2fwww.epochtimes.com%2fgb%2f26%2f8%2f9%2fn14826095.htm&c=4591700252935214793&mkt=en-us",
       "summary": "【大纪元2026年08月09日讯】（大纪元记者刘毅报导）8月9日，中共官方发布的7月份居民消费价格指数（CPI）和工业生产者出厂价格指数（PPI）显示，两个质数均出现同比涨幅下滑的现象，有分析认为，CPI涨幅非常小显示居民的整体消费意愿和购买力依然谨慎 ...",
       "published_raw": "Sun, 09 Aug 2026 01:53:00 GMT",
+      "source": "BingNews",
+      "topic": "宏观/物价",
+      "score": 13
+    },
+    {
+      "title": "美联储面临压力？不顾特朗普反对坚持加息，全球陆续减持美债",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26016b3d494743913f887a088a1d17&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116960491_122483404&c=12748983982461735005&mkt=en-us",
+      "summary": "美联储12月9日年内第二次加息，而总统特朗普一直在公开要求降息。两边的立场正面相撞，全球债券市场随即剧烈波动，大批资金卖出美债。美联储为什么执意要和白宫对着干？ 美联储这次加息，说穿了还是冲着通胀去的。根据美国官方公布的数据，10月美国核心消费支出物价指数同比涨到3.3%，核心居民消费价格指数连续三个月环比上涨0.3%，物价回落的速度比之前预想的慢很多。 再加上中东局势一直没缓和，能源价格居高不下 ...",
+      "published_raw": "Fri, 18 Dec 2026 13:07:00 GMT",
+      "source": "BingNews",
+      "topic": "宏观/物价",
+      "score": 13
+    },
+    {
+      "title": "美国通胀逻辑生变！美联储“三把手”点名AI投资热潮 暗示仍需加息",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26016b3d494743913f887a088a1d17&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612193959463950.html&c=3377160340517591297&mkt=en-us",
+      "summary": "财联社12月19日讯当地时间周五，有着美联储“三把手”之称的纽约联储主席威廉姆斯表示，考虑到旺盛的需求持续助推通胀，美联储可能需要进一步加息，以维持美国经济的供需平衡。 威廉姆斯在接受媒体采访时表示：“鉴于我们看到需求走强，我认为这确实意味着需要略高一些的利率，以确保供需保持平衡，并使眼下的通胀压力随着时间推移逐渐消退，避免其变得更加广泛，甚至更加持久。” 值得关注的是，威廉姆斯特别指出，推动美国 ...",
+      "published_raw": "Fri, 18 Dec 2026 16:00:00 GMT",
+      "source": "BingNews",
+      "topic": "宏观/物价",
+      "score": 13
+    },
+    {
+      "title": "美联储重磅！最青睐通胀指标超预期，12月加息概率升高",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26016b3d494743913f887a088a1d17&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-11-26%2fdoc-inizzftq8215331.shtml&c=3735932296706955787&mkt=en-us",
+      "summary": "市场开始博弈明年是否会3次上调利率。 最新公布的数据显示，美国通胀在10月进一步偏离联邦公开市场委员会FOMC 2%的政策目标。作为美联储年终会议前最后一个物价指标，这进一步强化了市场对12月再次加息的预期，也引发了对2027年央行还需采取多少紧缩措施 ...",
+      "published_raw": "Wed, 25 Nov 2026 23:13:00 GMT",
       "source": "BingNews",
       "topic": "宏观/物价",
       "score": 13
@@ -135,7 +162,7 @@
     },
     {
       "title": "中国9月CPI低于预期 PPI上涨难掩内需疲弱",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17c3c0e44869380f32f719b67c5&url=https%3a%2f%2fwww.epochtimes.com%2fgb%2f26%2f10%2f14%2fn14869654.htm&c=8722525437934791767&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2601681621408cb6c614dd6f0d8770&url=https%3a%2f%2fwww.epochtimes.com%2fgb%2f26%2f10%2f14%2fn14869654.htm&c=8722525437934791767&mkt=en-us",
       "summary": "【大纪元2026年10月14日讯】（大纪元记者方晓综合报导）中共国家统计局10月14日公布2026年9月居民消费价格指数（CPI）及工业 ...",
       "published_raw": "Wed, 14 Oct 2026 12:39:00 GMT",
       "source": "BingNews",
@@ -144,7 +171,7 @@
     },
     {
       "title": "中国8月CPI同比涨0.6% PPI同比降1.8% 中国面对通缩还是通胀？",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17c3c0e44869380f32f719b67c5&url=https%3a%2f%2fwww.rfa.org%2fmandarin%2fyataibaodao%2fjingmao%2fhx1-chinas-consumer-prices-rise-in-august-09092024082711.html&c=3148812675677935615&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2601681621408cb6c614dd6f0d8770&url=https%3a%2f%2fwww.rfa.org%2fmandarin%2fyataibaodao%2fjingmao%2fhx1-chinas-consumer-prices-rise-in-august-09092024082711.html&c=3148812675677935615&mkt=en-us",
       "summary": "整体CPI虽比上一季好，但这种经过校正的状况，仍趋近于零，甚至有可能是负的。 PPI下跌在扩大，更糟。 郑政秉说：“中国还可以拿出来炫耀的只有汽车产业，它也在衰退，不管电动车、传统柴油车都在衰退。",
       "published_raw": "Sun, 08 Sep 2024 21:00:00 GMT",
       "source": "BingNews",
@@ -152,35 +179,17 @@
       "score": 12
     },
     {
-      "title": "央行开展2465亿元隔夜逆回购操作",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17d306043d4a144a300768ce386&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261218A06LJM00&c=11302190677421216157&mkt=en-us",
-      "summary": "据央行官网消息，2026年12月18日中国人民银行以固定利率、数量招标方式开展了2465亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：金融名词解读——隔夜逆回购隔夜逆回购为央行向一级交易商购买有价证券，并约定在次日将有价证券卖给一级交易商的公开市场操作行为，逆回购为央行向市场上投放流动性的操作。此 ...",
-      "published_raw": "Thu, 17 Dec 2026 11:47:00 GMT",
+      "title": "新数据反映中国经济疲软加剧 政治局急开会谈明年经济部署",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2601681621408cb6c614dd6f0d8770&url=https%3a%2f%2fwww.rfa.org%2fmandarin%2fshangye%2fjingji%2f2024%2f12%2f09%2fchina-economy-cpi-ppi-slowdown%2f&c=3128886718957885078&mkt=en-us",
+      "summary": "在中共中央经济工作会议召开前夕，官方公布的反映消费力的CPI和影响企业经营的PPI等数据，均显示救市政策齐发后，中国经济仍持续疲软，已延迟召开的政治局会议突然召开，把明年经济工作列入会议重点。 11月没有召开的中共中央政治局会议，突然在周一(12 ...",
+      "published_raw": "Tue, 10 Dec 2024 10:12:00 GMT",
       "source": "BingNews",
       "topic": "宏观/物价",
       "score": 12
-    },
-    {
-      "title": "纽约联储行长威廉姆斯称美联储需进一步加息以遏制通胀",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17f342842c1a15672e03f90a8ca&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fc%2f2026-12-16%2fdoc-inkehcpa7170427.shtml%3fr%3d0&c=3213251093905688540&mkt=en-us",
-      "summary": "纽约联储行长约翰·威廉姆斯表示，美联储需要进一步加息，以遏制过高的通胀。 “近期数据证实，通胀的潜在趋势尚未朝着期望的方向发展，与此同时，经济非但没有放缓，反而在走强，”威廉姆斯周二在为一场活动准备的演讲稿中表示。 “明年对政策立场进行一定程度的进一步收紧可能是合适的，以帮助实现我们的双重使命目标，”他表示。 近几个月来，威廉姆斯及其同僚对持续存在的通胀压力愈发担忧。上周，他们将利率上调25个基点 ...",
-      "published_raw": "Tue, 15 Dec 2026 16:00:00 GMT",
-      "source": "BingNews",
-      "topic": "宏观/物价",
-      "score": 12
-    },
-    {
-      "title": "12月18日央行开展2465亿元隔夜逆回购操作",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17d306043d4a144a300768ce386&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116461407_123753&c=5542571748158422508&mkt=en-us",
-      "summary": "中新网12月18日电 据中国人民银行网站消息，2026年12月18日中国人民银行以固定利率、数量招标方式开展了2465亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下： 该文观点仅代表作者本人，搜狐号系信息发布平台，搜狐仅提供信息存储空间服务。",
-      "published_raw": "Thu, 17 Dec 2026 11:44:00 GMT",
-      "source": "BingNews",
-      "topic": "宏观/物价",
-      "score": 11
     },
     {
       "title": "深度｜隔夜逆回购开启在即，十年演变后，政策利率的终局将至？",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17d306043d4a144a300768ce386&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202606263784955633.html&c=3667093870295209533&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26016951cf4c6591ae0c778bfcdfb0&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202606263784955633.html&c=3667093870295209533&mkt=en-us",
       "summary": "央行将于下周一正式开展新增的隔夜逆回购操作，市场颇为关注。不仅是短期对于资金面的影响，对于经历十年演变、当前以7天期逆回购利率为核心的政策利率框架，未来隔夜逆回购利率是否会如市场预想的那样，成为利率走廊的最终基准利率？综合业内人士的 ...",
       "published_raw": "Fri, 26 Jun 2026 12:43:00 GMT",
       "source": "BingNews",
@@ -188,37 +197,64 @@
       "score": 11
     },
     {
-      "title": "人民币汇率被低估了吗？央行最新政策立场给出答案",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17e558b40a3b58eb37ab3857d82&url=https%3a%2f%2fnews.sina.cn%2f2026-10-09%2fdetail-iniurwaf7801199.d.html%3fvt%3d4&c=4972085821479556634&mkt=en-us",
-      "summary": "部分西方经济体将中国外贸强势归因于人民币汇率被低估。央行选择此时发布政策立场，是对外部施压的正面回应，也为市场构建出一个准确、完整的人民币汇率叙事与立场。 中国人民银行日前重磅发布关于人民币汇率的政策立场，一时间引发市场广泛关注。2025年以来，人民币对美元汇 ...",
-      "published_raw": "Fri, 09 Oct 2026 15:09:00 GMT",
-      "source": "BingNews",
+      "title": "央行公开市场开展2465亿元隔夜逆回购操作 - 经济观察网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PT0NDMkpCMjRPUllaRjJSWVBqekVJZGhadFlSUHRSRkJVcmg3ZHpFWDBvWXRFaVYyX2g0SVlfY0lTaU84bjZPV1BEaHJpMzNUVnlaSF8tNjk?oc=5",
+      "summary": "央行公开市场开展2465亿元隔夜逆回购操作 经济观察网",
+      "published_raw": "Fri, 18 Dec 2026 04:09:00 GMT",
+      "source": "GoogleNews",
       "topic": "宏观/物价",
-      "score": 11
+      "score": 10
     },
     {
-      "title": "美股三大指数集体大涨，美联储官员称明年或还需加息数次丨美股复盘",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17f342842c1a15672e03f90a8ca&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261218A05GSR00&c=17547237196491575849&mkt=en-us",
-      "summary": "美东时间12月17日，美股高开高走，三大指数集体大涨，科技股全线大涨；美联储官员围绕通胀与加息路径的最新表态，仍是市场关注焦点。道琼斯工业平均指数比前一交易日上涨1057.37点，收于48973.79点，涨幅为2.21%；标准普尔500种股票指数上涨222.52点，收于7196.60点，涨幅为3.19%；纳斯达克综合指数上涨971.68点，收于2442 ...",
-      "published_raw": "Thu, 17 Dec 2026 10:39:00 GMT",
+      "title": "央行突然出手！隔夜逆回购利率1.25%释放重磅信号",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26016951cf4c6591ae0c778bfcdfb0&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261031A08TVC00&c=9470230623656347432&mkt=en-us",
+      "summary": "央行副行长邹澜2026年7月曾提到，下一步将结合一级交易商需求，研究逐步增加隔夜逆回购的操作频率。 过去用来引导短端利率的日常工具却是7天逆回购，政策信号和市场实际交易之间隔着一层 期限错位。 这次调整把错位掰正了。",
+      "published_raw": "Sat, 31 Oct 2026 08:35:00 GMT",
       "source": "BingNews",
       "topic": "宏观/物价",
-      "score": 11
+      "score": 10
     },
     {
-      "title": "央行：12月18日开展了2465亿元隔夜逆回购操作",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17d306043d4a144a300768ce386&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116437532_114984&c=9467878497194474908&mkt=en-us",
-      "summary": "央行公告，12月18日开展了2465亿元隔夜逆回购操作，操作利率为1.25%。隔夜逆回购操作利率与上期保持不变。今日有2625亿元隔夜逆回购到期。返回搜狐，查看更多 该文观点仅代表作者本人，搜狐号系信息发布平台，搜狐仅提供信息存储空间服务。",
-      "published_raw": "Thu, 17 Dec 2026 11:22:00 GMT",
+      "title": "央行重磅！12月18日开展2465亿元隔夜逆回购操作",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26016951cf4c6591ae0c778bfcdfb0&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261218A0F0D500&c=5689204836937483183&mkt=en-us",
+      "summary": "中国人民银行12月18日公告称，以固定利率、数量招标方式开展了2465亿元隔夜逆回购操作，全额满足了一级交易商需求。今日公开市场有2625亿元隔夜逆回购到期，今日实现净回笼160亿元。昨日，资金利率普遍上行。上海银行间同业拆放利率（Shibor）隔夜上行1.91个基点报1.2751%，7天Shibor上行0.10个基点报1.29%。截至昨日收盘， ...",
+      "published_raw": "Fri, 18 Dec 2026 09:57:00 GMT",
+      "source": "BingNews",
+      "topic": "宏观/物价",
+      "score": 10
+    },
+    {
+      "title": "央行开展5000亿元买断式逆回购，长短协同护航年末流动性",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26016951cf4c6591ae0c778bfcdfb0&url=https%3a%2f%2fwww.sohu.com%2fa%2f1114997951_115479&c=7307643080440368298&mkt=en-us",
+      "summary": "12月15日，年末银行体系流动性迎来央行重要补给。据中国人民银行网站消息，今日（12月15日）央行以固定数量、利率招标、多重价位中标方式开展5000亿元买断式逆回购操作，期限为6个月（182天），到期日为2027年6月15日（遇节假日顺延）。同日，央行还以相同招标方式开展4000亿元14天期逆回购操作。上述两项操作单日投放总量合计9000亿元；仅就这两项工具与今日到期的6000亿元6个月期买断式逆 ...",
+      "published_raw": "Tue, 15 Dec 2026 03:19:00 GMT",
+      "source": "BingNews",
+      "topic": "宏观/物价",
+      "score": 10
+    },
+    {
+      "title": "央行首次开展隔夜逆回购操作：规模3000亿元 为何未公布利率？",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26016951cf4c6591ae0c778bfcdfb0&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202606293786694763.html&c=9807316882814892975&mkt=en-us",
+      "summary": "首次隔夜逆回购操作正式落地。 2026年6月29日，央行发布公开市场业务交易公告称，当日以固定利率、数量招标方式开展了1575亿元7天期逆回购操作，全额满足了一级交易商需求。同时，开展了3000亿元隔夜逆回购操作。 在6月25日预告隔夜将实施隔夜逆回购时 ...",
+      "published_raw": "Mon, 29 Jun 2026 09:45:00 GMT",
       "source": "BingNews",
       "topic": "宏观/物价",
       "score": 10
     },
     {
       "title": "政策利率“换锚”迎来关键一步 央行：隔夜逆回购操作将于每个工作 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17d306043d4a144a300768ce386&url=https%3a%2f%2fforex.eastmoney.com%2fa%2f202610313917324529.html&c=12231852799444984874&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26016951cf4c6591ae0c778bfcdfb0&url=https%3a%2f%2fforex.eastmoney.com%2fa%2f202610313917324529.html&c=12231852799444984874&mkt=en-us",
       "summary": "政策利率“换锚”迎来关键一步。中国人民银行10月30日发布公开市场业务公告称，为进一步优化短端利率调控机制，从2026年11月2日起，公开市场操作进行三项调整。 首先，每个工作日开展隔夜逆回购操作招标，采用固定利率、数量招标。目前操作利率为1.25%。",
       "published_raw": "Fri, 30 Oct 2026 17:00:00 GMT",
+      "source": "BingNews",
+      "topic": "宏观/物价",
+      "score": 10
+    },
+    {
+      "title": "央行15日开展1815亿元隔夜逆回购操作",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26016951cf4c6591ae0c778bfcdfb0&url=https%3a%2f%2fwww.sohu.com%2fa%2f1115044672_211762&c=16385081615445579169&mkt=en-us",
+      "summary": "另外，央行预告今日开展5000亿元买断式逆回购、4000亿元14天期逆回购。今日公开市场有3190亿元隔夜逆回购到期，另有6000亿元买断式逆回购到期，今日实现净投放1625亿元。昨日，资金利率涨跌互现。 据大力财经了解，上海银行间同业拆放利率（Shibor）隔夜下行0.2个基点报1.253%，7天Shibor上行1.57个基点报1.2887%。截至昨日收盘，DR007加权平均利率上行1.39个基 ...",
+      "published_raw": "Tue, 15 Dec 2026 05:01:00 GMT",
       "source": "BingNews",
       "topic": "宏观/物价",
       "score": 10
@@ -233,37 +269,28 @@
       "score": 10
     },
     {
-      "title": "哈马克称美联储2027年还需再加息几次 通胀思维引担忧",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17f342842c1a15672e03f90a8ca&url=https%3a%2f%2fmilitary.china.com%2fnews%2f13004177%2f20261218%2f50057567.html&c=3109879305554186903&mkt=en-us",
-      "summary": "克利夫兰联储主席哈马克周四表示，如果美联储既要抑制通胀又要防止通胀心理在社会中扎根，2027年可能需要多次加息。她在领英发文警告称，“通胀思维”正在形成，并指出自己在10月28日的联邦公开市场委员会会议上反对维持利率不变。 FOMC上周三将联邦基金利率上调25个基点至4%—4.25%，9月16日也曾加息同样幅度。根据委员会最新预测，2027年底利率将落在4.6%（区间4.5%—4.75%），相当于 ...",
-      "published_raw": "Thu, 17 Dec 2026 11:09:00 GMT",
+      "title": "美联储深夜传声，通胀回落不代表停止加息，市场预期要重估",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26016b3d494743913f887a088a1d17&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116585555_116333&c=14823983278009120736&mkt=en-us",
+      "summary": "很多投资者已经习惯了一套固定逻辑：通胀涨，美联储加息；通胀降，加息停止甚至转向降息。但最近美联储官员接连放出的声音，正在撕掉这条惯性思维。市场可能要慢慢接受一个以前不常看到的新现实：通胀可以一边往下走，美联储一边继续加息。 这一次，克利夫兰联储主席哈马克、圣路易斯联储主席穆萨莱姆先后公开表态，把美联储藏在点阵图背后的顾虑直接摆上台面。尤其是哈马克，今年拥有FOMC投票权，她的讲话分量更重。连续两天 ...",
+      "published_raw": "Fri, 18 Dec 2026 05:48:00 GMT",
       "source": "BingNews",
       "topic": "宏观/物价",
       "score": 10
     },
     {
-      "title": "美联储哈玛克放话2027需多次加息，古尔斯比拒绝提前摊牌",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17f342842c1a15672e03f90a8ca&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116439132_123055055&c=3183368608668671542&mkt=en-us",
-      "summary": "周四，两位地区联储主席同日就加息前景发声。芝加哥联储主席古尔斯比拒绝预设明年1月是否加息，克利夫兰联储主席哈玛克则预计2027年仍需多次上调利率，以给持续高企的通胀降温。 上周，负责制定利率的联邦公开市场委员会（FOMC）一致投票决定，将联邦基金利率目标区间上调25个基点至4%至4.25%。这是美联储继今年9月之后的年内第二次加息，旨在抑制重新抬头的通胀。 上周公布的利率预测中值显示，官员们预计明 ...",
-      "published_raw": "Thu, 17 Dec 2026 11:26:00 GMT",
+      "title": "美联储如期加息25基点，通胀压力难消，市场紧盯明年利率走向",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26016b3d494743913f887a088a1d17&url=https%3a%2f%2fwww.dzwww.com%2fnews%2fyw%2f202612%2ft20261210_18375215.htm&c=10044739573614142634&mkt=en-us",
+      "summary": "新西兰联储会议纪要显示，委员们一致认为，如果通胀压力大致按预期演变，未来可能需要进一步加息。委员会指出，此次加息将使官方现金利率达到长期中性利率的中心估值水平附近。基准预测显示短期内将进一步收紧政策，但后续加息的时机和幅度仍存在不确定性。",
+      "published_raw": "Wed, 09 Dec 2026 16:00:00 GMT",
       "source": "BingNews",
       "topic": "宏观/物价",
       "score": 10
     },
     {
       "title": "纽约联储主席：美联储仍需加息 通胀压力持续",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17f342842c1a15672e03f90a8ca&url=https%3a%2f%2fnews.china.com%2fsocialgd%2f10000169%2f20261216%2f50048831_all.html&c=3336691820000619603&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26016b3d494743913f887a088a1d17&url=https%3a%2f%2fnews.china.com%2fsocialgd%2f10000169%2f20261216%2f50048831_all.html&c=3336691820000619603&mkt=en-us",
       "summary": "纽约联储主席：美联储仍需加息 通胀压力持续。美东时间12月15日，美股高开后持续走弱，三大指数尾盘加速下滑、集体收跌。当天公布的美国11月核心生产者价格指数（PPI）涨幅高于市场预期，纽约联储主席威廉姆斯表示需要通过继续加息来遏制通胀。",
       "published_raw": "Wed, 16 Dec 2026 02:44:00 GMT",
-      "source": "BingNews",
-      "topic": "宏观/物价",
-      "score": 10
-    },
-    {
-      "title": "美联储重磅！最青睐通胀指标超预期，12月加息概率升高",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17f342842c1a15672e03f90a8ca&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261126A04HZS00&c=18195155343142246584&mkt=en-us",
-      "summary": "最新公布的数据显示，美国通胀在10月进一步偏离联邦公开市场委员会FOMC 2%的政策目标。作为美联储年终会议前最后一个物价指标，这进一步强化了市场对12月再次加息的预期，也引发了对2027年央行还需采取多少紧缩措施的疑问。 受此影响，美股短线跳水，美元 ...",
-      "published_raw": "Wed, 25 Nov 2026 23:18:00 GMT",
       "source": "BingNews",
       "topic": "宏观/物价",
       "score": 10
@@ -274,33 +301,6 @@
       "summary": "中国经济半年报 | PPI-CPI剪刀差创4年新高，如何打破价格分化？ Jiemian.com",
       "published_raw": "Fri, 10 Jul 2026 07:00:00 GMT",
       "source": "GoogleNews",
-      "topic": "宏观/物价",
-      "score": 9
-    },
-    {
-      "title": "8月CPI、PPI双回升杨宜勇：价格“回暖”中见经济韧性|国家统计局|物价|数据|涨幅|上涨 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yRFJiSWF1TWFVUGQwNHctNTN0MDBLQWp6TUlyMjhFZFpjTEF1U0JXSGVCYkcyZldkSmV0S0RGOVNPLVFIQm1vemowQ3RmQVlJWDBOQmduVlpKYmxUejUtZzlYc2xwSnEyMERiMFJnbUNwSDM5cklNaQ?oc=5",
-      "summary": "8月CPI、PPI双回升杨宜勇：价格“回暖”中见经济韧性|国家统计局|物价|数据|涨幅|上涨 新浪财经",
-      "published_raw": "Thu, 17 Sep 2026 07:00:00 GMT",
-      "source": "GoogleNews",
-      "topic": "宏观/物价",
-      "score": 9
-    },
-    {
-      "title": "中国CPI、PPI均低于预期 学者：“K型分化”因新旧动能衔接不畅",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17c3c0e44869380f32f719b67c5&url=https%3a%2f%2fwww.zaobao.com.sg%2ffinance%2fchina%2fstory20260809-9495299&c=11031394687416015143&mkt=en-us",
-      "summary": "中国官方最新数据显示，7月工业生产者出厂价格指数（PPI）连续四个月加速上涨后，涨幅回落至3.5% 。图为河北省安平县丝网集团共享智造中试工厂的工作人员在监测机械臂运输情况。 （新华社） ...",
-      "published_raw": "Sun, 09 Aug 2026 16:15:00 GMT",
-      "source": "BingNews",
-      "topic": "宏观/物价",
-      "score": 9
-    },
-    {
-      "title": "全球媒体聚焦 | 外媒关注中国经济稳健前行、动能向新",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24b17c3c0e44869380f32f719b67c5&url=https%3a%2f%2fnews.ifeng.com%2fc%2f8yjpEPgEIRQ&c=2907927635950910142&mkt=en-us",
-      "summary": "文章分析认为，PPI同比涨幅回落、环比由涨转降，主要源于国际原油、有色金属等上游大宗商品价格回调；如果大宗商品价格持续走低，中国商品出口价格将更趋稳定，这对全球下游进口商和制造商而言无疑是利好消息。",
-      "published_raw": "Wed, 09 Dec 2026 23:35:00 GMT",
-      "source": "BingNews",
       "topic": "宏观/物价",
       "score": 9
     }
